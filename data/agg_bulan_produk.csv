@@ -1,0 +1,313 @@
+bulan_no,kategori,sub_kategori,net_sales,unit_terjual,baris_sale,baris_return
+1,"Children","Accessories","7994.00",635,579,26
+1,"Children","Baby (0-12 months)","14721.75",672,593,36
+1,"Children","Coats","60554.90",2152,1945,97
+1,"Children","Girl and Boy (1-5 years, 6-14 years)","22469.50",666,607,30
+1,"Children","Pajamas","15079.75",700,625,25
+1,"Children","Sweaters","40691.75",2025,1852,101
+1,"Feminine","Accessories","12778.50",1011,931,52
+1,"Feminine","Coats and Blazers","122781.00",3186,2912,161
+1,"Feminine","Dresses and Jumpsuits","74183.50",1738,1574,94
+1,"Feminine","Lingerie and Pajamas","21314.25",993,901,48
+1,"Feminine","Pants and Jeans","85573.50",1838,1660,98
+1,"Feminine","Shirts and Blouses","52268.00",1762,1630,62
+1,"Feminine","Skirts and Shorts","39463.50",1821,1665,71
+1,"Feminine","Sportswear","57565.25",1765,1602,84
+1,"Feminine","Suits and Sets","130359.75",1761,1619,85
+1,"Feminine","Sweaters and Knitwear","78984.95",3170,2867,170
+1,"Feminine","T-shirts and Tops","34161.50",1793,1621,96
+1,"Masculine","Accessories","12002.25",1011,921,49
+1,"Masculine","Coats and Blazers","153253.20",3767,3433,182
+1,"Masculine","Pants and Jeans","106576.50",2293,2071,117
+1,"Masculine","Shirts","48874.50",2296,2106,128
+1,"Masculine","Sportswear","77069.75",2363,2104,124
+1,"Masculine","Suits and Blazers","167475.25",2302,2036,108
+1,"Masculine","Sweaters and Sweatshirts","95099.10",3746,3400,142
+1,"Masculine","T-shirts and Polos","63897.50",2307,2083,122
+1,"Masculine","Underwear and Pajamas","22375.00",1028,945,65
+2,"Children","Accessories","9275.00",712,639,34
+2,"Children","Baby (0-12 months)","14500.50",680,624,42
+2,"Children","Coats","25433.40",628,565,32
+2,"Children","Girl and Boy (1-5 years, 6-14 years)","22165.00",648,594,28
+2,"Children","Pajamas","13669.50",639,573,28
+2,"Children","Sweaters","19319.50",663,592,36
+2,"Feminine","Accessories","13221.00",1054,943,52
+2,"Feminine","Coats and Blazers","92282.30",1752,1611,72
+2,"Feminine","Dresses and Jumpsuits","77157.50",1767,1608,88
+2,"Feminine","Lingerie and Pajamas","21546.50",990,900,49
+2,"Feminine","Pants and Jeans","83140.00",1781,1618,93
+2,"Feminine","Shirts and Blouses","50680.00",1720,1578,89
+2,"Feminine","Skirts and Shorts","38376.50",1787,1641,93
+2,"Feminine","Sportswear","54684.50",1655,1515,70
+2,"Feminine","Suits and Sets","137210.00",1851,1671,85
+2,"Feminine","Sweaters and Knitwear","55683.10",1676,1534,88
+2,"Feminine","T-shirts and Tops","34244.00",1821,1658,131
+2,"Masculine","Accessories","12288.00",1023,917,43
+2,"Masculine","Coats and Blazers","121317.50",2265,2050,104
+2,"Masculine","Pants and Jeans","105674.50",2269,2058,122
+2,"Masculine","Shirts","47441.50",2227,2018,123
+2,"Masculine","Sportswear","75487.00",2332,2065,118
+2,"Masculine","Suits and Blazers","166334.50",2298,2082,119
+2,"Masculine","Sweaters and Sweatshirts","74561.00",2269,2044,105
+2,"Masculine","T-shirts and Polos","62201.50",2266,2080,118
+2,"Masculine","Underwear and Pajamas","21179.50",950,873,43
+3,"Children","Accessories","18620.00",1017,913,62
+3,"Children","Baby (0-12 months)","31405.00",971,880,48
+3,"Children","Coats","55081.00",972,892,51
+3,"Children","Girl and Boy (1-5 years, 6-14 years)","269557.81",8505,7743,367
+3,"Children","Pajamas","32550.00",991,895,49
+3,"Children","Sweaters","40424.00",965,886,50
+3,"Feminine","Accessories","29037.00",1538,1413,76
+3,"Feminine","Coats and Blazers","187638.50",2684,2436,129
+3,"Feminine","Dresses and Jumpsuits","285115.30",6305,5757,317
+3,"Feminine","Lingerie and Pajamas","47752.50",1492,1363,75
+3,"Feminine","Pants and Jeans","182859.50",2709,2427,127
+3,"Feminine","Shirts and Blouses","191190.67",6468,5910,295
+3,"Feminine","Skirts and Shorts","83858.00",2688,2433,139
+3,"Feminine","Sportswear","126727.00",2712,2448,149
+3,"Feminine","Suits and Sets","276606.00",2688,2453,137
+3,"Feminine","Sweaters and Knitwear","122851.00",2595,2366,147
+3,"Feminine","T-shirts and Tops","71670.50",2574,2374,160
+3,"Masculine","Accessories","24691.00",1392,1275,76
+3,"Masculine","Coats and Blazers","239442.00",3351,3037,205
+3,"Masculine","Pants and Jeans","214187.50",3339,3041,200
+3,"Masculine","Shirts","161051.12",7124,6500,328
+3,"Masculine","Sportswear","168266.00",3454,3143,183
+3,"Masculine","Suits and Blazers","355504.50",3438,3083,161
+3,"Masculine","Sweaters and Sweatshirts","161188.50",3392,3078,190
+3,"Masculine","T-shirts and Polos","202109.22",7209,6538,353
+3,"Masculine","Underwear and Pajamas","50682.00",1543,1381,69
+4,"Children","Accessories","15240.50",798,713,41
+4,"Children","Baby (0-12 months)","25895.00",818,746,62
+4,"Children","Coats","46221.50",789,714,37
+4,"Children","Girl and Boy (1-5 years, 6-14 years)","38669.22",833,759,64
+4,"Children","Pajamas","27428.50",836,753,43
+4,"Children","Sweaters","36255.50",858,760,41
+4,"Feminine","Accessories","23262.50",1233,1136,62
+4,"Feminine","Coats and Blazers","150890.00",2158,2008,102
+4,"Feminine","Dresses and Jumpsuits","144279.38",2278,2057,140
+4,"Feminine","Lingerie and Pajamas","41871.00",1286,1169,60
+4,"Feminine","Pants and Jeans","141308.50",2092,1922,110
+4,"Feminine","Shirts and Blouses","92668.20",2225,2045,124
+4,"Feminine","Skirts and Shorts","68381.00",2186,2005,104
+4,"Feminine","Sportswear","106356.50",2224,2013,90
+4,"Feminine","Suits and Sets","236482.00",2272,2040,98
+4,"Feminine","Sweaters and Knitwear","111977.50",2305,2076,121
+4,"Feminine","T-shirts and Tops","59999.50",2145,1947,93
+4,"Masculine","Accessories","22046.50",1275,1169,66
+4,"Masculine","Coats and Blazers","214597.50",2936,2669,149
+4,"Masculine","Pants and Jeans","186079.50",2874,2633,143
+4,"Masculine","Shirts","89399.76",2844,2583,157
+4,"Masculine","Sportswear","141364.00",2887,2608,130
+4,"Masculine","Suits and Blazers","306519.00",2933,2640,128
+4,"Masculine","Sweaters and Sweatshirts","135609.50",2877,2629,150
+4,"Masculine","T-shirts and Polos","105750.39",2776,2496,149
+4,"Masculine","Underwear and Pajamas","42718.00",1301,1177,69
+5,"Children","Accessories","29031.51",1958,1777,105
+5,"Children","Baby (0-12 months)","21585.50",666,608,28
+5,"Children","Coats","38962.00",662,611,38
+5,"Children","Girl and Boy (1-5 years, 6-14 years)","72185.64",1903,1740,103
+5,"Children","Pajamas","50800.05",1951,1758,103
+5,"Children","Sweaters","25921.00",612,558,31
+5,"Feminine","Accessories","18568.50",991,888,49
+5,"Feminine","Coats and Blazers","121751.00",1717,1554,65
+5,"Feminine","Dresses and Jumpsuits","161438.80",3066,2817,155
+5,"Feminine","Lingerie and Pajamas","30766.50",959,864,51
+5,"Feminine","Pants and Jeans","117515.00",1677,1509,62
+5,"Feminine","Shirts and Blouses","74667.50",1780,1602,78
+5,"Feminine","Skirts and Shorts","81760.61",3126,2819,147
+5,"Feminine","Sportswear","82297.00",1745,1588,91
+5,"Feminine","Suits and Sets","178099.50",1725,1584,90
+5,"Feminine","Sweaters and Knitwear","84629.00",1757,1596,95
+5,"Feminine","T-shirts and Tops","73327.05",3098,2839,171
+5,"Masculine","Accessories","17879.50",1000,924,44
+5,"Masculine","Coats and Blazers","164505.50",2213,2045,84
+5,"Masculine","Pants and Jeans","227896.59",4227,3798,209
+5,"Masculine","Shirts","70602.00",2218,2039,104
+5,"Masculine","Sportswear","107826.50",2189,1977,96
+5,"Masculine","Suits and Blazers","231333.50",2229,2033,113
+5,"Masculine","Sweaters and Sweatshirts","110969.50",2290,2094,99
+5,"Masculine","T-shirts and Polos","138457.69",4306,3886,219
+5,"Masculine","Underwear and Pajamas","34896.00",1059,960,49
+6,"Children","Accessories","12301.00",673,596,35
+6,"Children","Baby (0-12 months)","20329.50",642,576,44
+6,"Children","Coats","37876.50",642,588,34
+6,"Children","Girl and Boy (1-5 years, 6-14 years)","28300.00",609,564,46
+6,"Children","Pajamas","21151.88",641,583,32
+6,"Children","Sweaters","26897.50",646,593,40
+6,"Feminine","Accessories","17966.50",948,873,46
+6,"Feminine","Coats and Blazers","119784.50",1708,1563,89
+6,"Feminine","Dresses and Jumpsuits","108728.50",1693,1545,95
+6,"Feminine","Lingerie and Pajamas","29832.00",925,831,51
+6,"Feminine","Pants and Jeans","123760.00",1791,1627,91
+6,"Feminine","Shirts and Blouses","66264.50",1564,1449,72
+6,"Feminine","Skirts and Shorts","52977.75",1665,1525,82
+6,"Feminine","Sportswear","79413.00",1648,1500,70
+6,"Feminine","Suits and Sets","167216.50",1610,1482,82
+6,"Feminine","Sweaters and Knitwear","81078.00",1686,1526,99
+6,"Feminine","T-shirts and Tops","48958.88",1723,1573,84
+6,"Masculine","Accessories","18251.50",1024,915,52
+6,"Masculine","Coats and Blazers","164772.00",2249,2023,114
+6,"Masculine","Pants and Jeans","138736.00",2127,1941,114
+6,"Masculine","Shirts","69677.00",2179,1983,104
+6,"Masculine","Sportswear","106341.50",2134,1939,105
+6,"Masculine","Suits and Blazers","232982.00",2228,2016,106
+6,"Masculine","Sweaters and Sweatshirts","104638.50",2209,2003,129
+6,"Masculine","T-shirts and Polos","84456.00",2147,1954,118
+6,"Masculine","Underwear and Pajamas","29598.00",900,823,39
+7,"Children","Accessories","10308.00",620,568,32
+7,"Children","Baby (0-12 months)","17474.00",606,565,38
+7,"Children","Coats","32541.00",601,569,29
+7,"Children","Girl and Boy (1-5 years, 6-14 years)","30482.50",703,647,35
+7,"Children","Pajamas","18773.00",626,564,40
+7,"Children","Sweaters","24771.00",643,589,31
+7,"Feminine","Accessories","17954.00",1047,941,57
+7,"Feminine","Coats and Blazers","103345.50",1669,1542,104
+7,"Feminine","Dresses and Jumpsuits","101354.50",1742,1581,83
+7,"Feminine","Lingerie and Pajamas","27277.00",947,875,55
+7,"Feminine","Pants and Jeans","114798.50",1845,1679,92
+7,"Feminine","Shirts and Blouses","69579.50",1797,1623,71
+7,"Feminine","Skirts and Shorts","46964.00",1635,1497,71
+7,"Feminine","Sportswear","70981.00",1643,1505,86
+7,"Feminine","Suits and Sets","174282.00",1850,1672,95
+7,"Feminine","Sweaters and Knitwear","78956.00",1799,1619,83
+7,"Feminine","T-shirts and Tops","46811.50",1781,1625,76
+7,"Masculine","Accessories","15693.50",975,862,54
+7,"Masculine","Coats and Blazers","144575.50",2214,2002,128
+7,"Masculine","Pants and Jeans","133584.00",2210,2027,102
+7,"Masculine","Shirts","66951.00",2339,2121,124
+7,"Masculine","Sportswear","102714.50",2342,2123,140
+7,"Masculine","Suits and Blazers","207384.00",2218,2038,124
+7,"Masculine","Sweaters and Sweatshirts","97980.00",2273,2020,119
+7,"Masculine","T-shirts and Polos","79599.50",2274,2053,122
+7,"Masculine","Underwear and Pajamas","29836.50",1008,925,44
+8,"Children","Accessories","10822.00",645,593,34
+8,"Children","Baby (0-12 months)","19573.50",646,596,24
+8,"Children","Coats","35602.00",657,598,31
+8,"Children","Girl and Boy (1-5 years, 6-14 years)","31841.00",737,675,40
+8,"Children","Pajamas","19643.50",664,611,35
+8,"Children","Sweaters","24020.00",642,588,44
+8,"Feminine","Accessories","16897.00",992,894,49
+8,"Feminine","Coats and Blazers","111555.00",1744,1602,103
+8,"Feminine","Dresses and Jumpsuits","105436.00",1807,1634,99
+8,"Feminine","Lingerie and Pajamas","28701.00",980,878,53
+8,"Feminine","Pants and Jeans","108797.00",1753,1585,92
+8,"Feminine","Shirts and Blouses","66136.00",1719,1570,75
+8,"Feminine","Skirts and Shorts","52704.00",1822,1657,91
+8,"Feminine","Sportswear","76272.50",1783,1629,98
+8,"Feminine","Suits and Sets","174787.00",1865,1701,104
+8,"Feminine","Sweaters and Knitwear","78838.00",1818,1639,122
+8,"Feminine","T-shirts and Tops","45758.00",1764,1591,87
+8,"Masculine","Accessories","15961.50",1003,926,54
+8,"Masculine","Coats and Blazers","157539.50",2356,2120,124
+8,"Masculine","Pants and Jeans","145395.00",2435,2199,137
+8,"Masculine","Shirts","65566.50",2269,2051,115
+8,"Masculine","Sportswear","100878.00",2281,2061,127
+8,"Masculine","Suits and Blazers","208529.00",2214,2024,121
+8,"Masculine","Sweaters and Sweatshirts","100158.50",2274,2062,110
+8,"Masculine","T-shirts and Polos","79128.00",2254,2028,121
+8,"Masculine","Underwear and Pajamas","28387.50",955,885,50
+9,"Children","Accessories","24502.50",1200,1091,55
+9,"Children","Baby (0-12 months)","38407.00",1139,1041,61
+9,"Children","Coats","187522.38",5438,4959,257
+9,"Children","Girl and Boy (1-5 years, 6-14 years)","166121.62",5590,5098,297
+9,"Children","Pajamas","38770.00",1189,1098,53
+9,"Children","Sweaters","49283.00",1170,1074,53
+9,"Feminine","Accessories","33478.50",1766,1596,78
+9,"Feminine","Coats and Blazers","243528.50",3270,2991,196
+9,"Feminine","Dresses and Jumpsuits","253760.65",6116,5579,294
+9,"Feminine","Lingerie and Pajamas","58927.50",1828,1640,106
+9,"Feminine","Pants and Jeans","212251.00",3115,2865,164
+9,"Feminine","Shirts and Blouses","172800.96",6052,5510,334
+9,"Feminine","Skirts and Shorts","130343.87",6067,5544,317
+9,"Feminine","Sportswear","152750.00",3250,2984,164
+9,"Feminine","Suits and Sets","346810.00",3180,2862,159
+9,"Feminine","Sweaters and Knitwear","157409.50",3197,2924,188
+9,"Feminine","T-shirts and Tops","99255.00",3211,2920,172
+9,"Masculine","Accessories","32465.50",1829,1648,96
+9,"Masculine","Coats and Blazers","311782.00",4040,3675,224
+9,"Masculine","Pants and Jeans","367781.86",8440,7662,423
+9,"Masculine","Shirts","173364.46",8450,7653,430
+9,"Masculine","Sportswear","204785.50",4132,3751,204
+9,"Masculine","Suits and Blazers","442306.50",4154,3776,258
+9,"Masculine","Sweaters and Sweatshirts","200004.50",4160,3830,203
+9,"Masculine","T-shirts and Polos","158197.50",3998,3614,204
+9,"Masculine","Underwear and Pajamas","59463.50",1827,1659,82
+10,"Children","Accessories","55481.80",3203,2916,164
+10,"Children","Baby (0-12 months)","37256.00",1105,1028,60
+10,"Children","Coats","64978.50",1117,1023,58
+10,"Children","Girl and Boy (1-5 years, 6-14 years)","55864.00",1097,1003,57
+10,"Children","Pajamas","35247.50",1091,1014,43
+10,"Children","Sweaters","116719.30",3217,2925,147
+10,"Feminine","Accessories","32124.00",1638,1489,77
+10,"Feminine","Coats and Blazers","228284.00",2980,2696,136
+10,"Feminine","Dresses and Jumpsuits","184989.50",2915,2653,147
+10,"Feminine","Lingerie and Pajamas","58387.50",1778,1585,84
+10,"Feminine","Pants and Jeans","202970.00",2945,2680,137
+10,"Feminine","Shirts and Blouses","132661.50",2985,2698,151
+10,"Feminine","Skirts and Shorts","95902.50",2905,2636,155
+10,"Feminine","Sportswear","208246.10",4987,4560,242
+10,"Feminine","Suits and Sets","324578.00",2987,2720,159
+10,"Feminine","Sweaters and Knitwear","223115.50",5032,4604,223
+10,"Feminine","T-shirts and Tops","90767.00",2998,2721,148
+10,"Masculine","Accessories","29410.00",1653,1520,96
+10,"Masculine","Coats and Blazers","289658.00",3741,3394,198
+10,"Masculine","Pants and Jeans","259874.50",3846,3517,192
+10,"Masculine","Shirts","125550.00",3930,3564,186
+10,"Masculine","Sportswear","261513.10",5938,5419,313
+10,"Masculine","Suits and Blazers","400555.50",3666,3358,167
+10,"Masculine","Sweaters and Sweatshirts","248717.70",5794,5256,323
+10,"Masculine","T-shirts and Polos","153161.00",3856,3504,193
+10,"Masculine","Underwear and Pajamas","54469.00",1675,1498,86
+11,"Children","Accessories","18604.80",979,891,72
+11,"Children","Baby (0-12 months)","30643.10",950,859,56
+11,"Children","Coats","53539.20",975,891,52
+11,"Children","Girl and Boy (1-5 years, 6-14 years)","45092.00",947,874,55
+11,"Children","Pajamas","29043.70",947,873,53
+11,"Children","Sweaters","42619.10",1022,926,44
+11,"Feminine","Accessories","26617.60",1417,1287,83
+11,"Feminine","Coats and Blazers","186035.80",2538,2313,117
+11,"Feminine","Dresses and Jumpsuits","160040.50",2623,2389,133
+11,"Feminine","Lingerie and Pajamas","46025.20",1462,1308,67
+11,"Feminine","Pants and Jeans","166457.50",2537,2321,118
+11,"Feminine","Shirts and Blouses","106962.50",2550,2325,113
+11,"Feminine","Skirts and Shorts","83600.70",2611,2382,121
+11,"Feminine","Sportswear","110931.40",2477,2265,118
+11,"Feminine","Suits and Sets","264252.90",2580,2331,148
+11,"Feminine","Sweaters and Knitwear","126264.20",2605,2376,110
+11,"Feminine","T-shirts and Tops","76037.20",2597,2367,139
+11,"Masculine","Accessories","25891.20",1497,1338,83
+11,"Masculine","Coats and Blazers","243701.70",3311,3019,182
+11,"Masculine","Pants and Jeans","208880.60",3318,3002,177
+11,"Masculine","Shirts","98651.20",3265,2962,175
+11,"Masculine","Sportswear","155395.80",3294,3013,189
+11,"Masculine","Suits and Blazers","346243.10",3306,3003,136
+11,"Masculine","Sweaters and Sweatshirts","154958.30",3349,3025,159
+11,"Masculine","T-shirts and Polos","127703.90",3387,3072,168
+11,"Masculine","Underwear and Pajamas","45774.10",1481,1339,72
+12,"Children","Accessories","38400.80",2901,2636,182
+12,"Children","Baby (0-12 months)","64143.95",2869,2616,138
+12,"Children","Coats","114850.05",2974,2743,125
+12,"Children","Girl and Boy (1-5 years, 6-14 years)","99867.75",2989,2721,151
+12,"Children","Pajamas","61778.60",2875,2619,139
+12,"Children","Sweaters","85033.15",3026,2705,159
+12,"Feminine","Accessories","54451.35",4259,3884,189
+12,"Feminine","Coats and Blazers","391976.10",7815,7135,392
+12,"Feminine","Dresses and Jumpsuits","332035.70",7838,7144,399
+12,"Feminine","Lingerie and Pajamas","95321.50",4352,3969,199
+12,"Feminine","Pants and Jeans","348414.45",7665,7044,400
+12,"Feminine","Shirts and Blouses","228608.10",7910,7162,384
+12,"Feminine","Skirts and Shorts","171762.05",7833,7104,396
+12,"Feminine","Sportswear","251037.20",8016,7284,365
+12,"Feminine","Suits and Sets","560038.30",7805,7097,403
+12,"Feminine","Sweaters and Knitwear","255633.00",7820,7129,415
+12,"Feminine","T-shirts and Tops","156147.05",7682,6993,352
+12,"Masculine","Accessories","52536.00",4367,3989,241
+12,"Masculine","Coats and Blazers","513075.80",10071,9220,481
+12,"Masculine","Pants and Jeans","455005.00",10230,9227,528
+12,"Masculine","Shirts","206783.70",9852,9018,524
+12,"Masculine","Sportswear","331345.40",10161,9171,550
+12,"Masculine","Suits and Blazers","728092.75",10159,9260,515
+12,"Masculine","Sweaters and Sweatshirts","312619.15",9850,8974,473
+12,"Masculine","T-shirts and Polos","265128.95",10093,9162,512
+12,"Masculine","Underwear and Pajamas","94987.75",4374,3935,206
