@@ -1,0 +1,3 @@
+# Hanya dibutuhkan untuk etl/01_ekstrak_bersihkan.py (data mentah Kaggle).
+# etl/02_bangun_data_dashboard.py memakai pustaka standar Python saja.
+pandas>=2.0
