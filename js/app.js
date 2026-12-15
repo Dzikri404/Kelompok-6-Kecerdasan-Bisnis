@@ -537,30 +537,6 @@
      ================================================================= */
   const RENDER = { ringkasan: renderRingkasan, tren: renderTren, kategori: renderKategori, kota: renderKota, target: renderTarget, tentang: renderTentang };
   const JUDUL = { ringkasan: "Kinerja Penjualan", tren: "Tren Bulanan", kategori: "Kategori & Retur", kota: "Kota Pelanggan", target: "Target KPI", tentang: "Tentang Data" };
-  const THEME_KEY = "auramode-dashboard-theme";
-  const THEMES = ["night", "cloudy", "day"];
-
-  function setTheme(theme, save = false) {
-    const selected = THEMES.includes(theme) ? theme : "cloudy";
-    document.documentElement.dataset.theme = selected;
-    document.querySelectorAll(".theme-btn").forEach((button) => {
-      const active = button.dataset.themeChoice === selected;
-      button.classList.toggle("active", active);
-      button.setAttribute("aria-pressed", String(active));
-    });
-    if (save) {
-      try { localStorage.setItem(THEME_KEY, selected); } catch (_) { /* Penyimpanan tema opsional. */ }
-    }
-  }
-
-  function initTheme() {
-    let saved = "cloudy";
-    try { saved = localStorage.getItem(THEME_KEY) || saved; } catch (_) { /* Gunakan tema bawaan. */ }
-    setTheme(saved);
-    document.querySelectorAll(".theme-btn").forEach((button) => {
-      button.addEventListener("click", () => setTheme(button.dataset.themeChoice, true));
-    });
-  }
 
   function render() {
     document.getElementById("judul-halaman").textContent = JUDUL[state.tab];
@@ -591,7 +567,6 @@
   }
 
   function init() {
-    initTheme();
     const fb = document.getElementById("filter-bulan");
     fb.innerHTML = `<option value="all">Jan–Des 2024 (semua bulan)</option>` +
       BULAN.map((b, i) => `<option value="${i}">${b.nama} 2024</option>`).join("");
