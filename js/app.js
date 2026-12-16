@@ -236,7 +236,7 @@
         { key: "tren", label: "Tren 12 bln", sortable: false,
           html: (r) => C.spark(r.p.net_sales, { bars: true, color: KATEGORI[r.p.kategori].hex, hi }) },
       ],
-      expand: (r) => insightSub(r.p, r, idx, totalNet),
+      expand: null,
     });
   }
 
@@ -320,7 +320,6 @@
     renderKategoriChart();
     renderSubTable();
     renderGoals();
-    renderInsights();
   }
 
   /* =================================================================
@@ -535,8 +534,8 @@
   /* =================================================================
      Filter, tab, dan render ulang
      ================================================================= */
-  const RENDER = { ringkasan: renderRingkasan, tren: renderTren, kategori: renderKategori, kota: renderKota, target: renderTarget, tentang: renderTentang };
-  const JUDUL = { ringkasan: "Kinerja Penjualan", tren: "Tren Bulanan", kategori: "Kategori & Retur", kota: "Kota Pelanggan", target: "Target KPI", tentang: "Tentang Data" };
+  const RENDER = { ringkasan: renderRingkasan, tren: () => { renderTren(); renderKota(); }, kategori: renderKategori };
+  const JUDUL = { ringkasan: "Kinerja Penjualan", tren: "Tren & Kota Pelanggan", kategori: "Kategori & Retur" };
   const THEME_KEY = "auramode-dashboard-theme";
   const THEMES = ["night", "cloudy", "day"];
 
@@ -554,12 +553,7 @@
   }
 
   function initTheme() {
-    let saved = "cloudy";
-    try { saved = localStorage.getItem(THEME_KEY) || saved; } catch (_) { /* Gunakan tema bawaan. */ }
-    setTheme(saved);
-    document.querySelectorAll(".theme-btn").forEach((button) => {
-      button.addEventListener("click", () => setTheme(button.dataset.themeChoice, true));
-    });
+    setTheme("day");
   }
 
   function render() {

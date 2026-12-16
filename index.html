@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="cloudy">
+<html lang="id" data-theme="day">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,25 +21,11 @@
 
     <nav class="tabs" role="tablist" aria-label="Halaman dashboard">
       <button class="tab active" role="tab" data-tab="ringkasan" aria-selected="true">Ringkasan</button>
-      <button class="tab" role="tab" data-tab="tren" aria-selected="false">Tren Bulanan</button>
+      <button class="tab" role="tab" data-tab="tren" aria-selected="false">Tren &amp; Kota</button>
       <button class="tab" role="tab" data-tab="kategori" aria-selected="false">Kategori &amp; Retur</button>
-      <button class="tab" role="tab" data-tab="kota" aria-selected="false">Kota Pelanggan</button>
-      <button class="tab" role="tab" data-tab="target" aria-selected="false">Target KPI</button>
-      <button class="tab" role="tab" data-tab="tentang" aria-selected="false">Tentang Data</button>
     </nav>
 
     <div class="topbar-actions">
-      <div class="theme-switch" role="group" aria-label="Pilih tema dashboard">
-        <button class="theme-btn" type="button" data-theme-choice="night" aria-label="Mode malam" title="Mode malam" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/><path d="M16.8 4.2v3.2M15.2 5.8h3.2"/></svg>
-        </button>
-        <button class="theme-btn" type="button" data-theme-choice="cloudy" aria-label="Mode berawan" title="Mode berawan" aria-pressed="true">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 18.5h9.3a3.5 3.5 0 0 0 .3-7 5.7 5.7 0 0 0-10.9-1.2 4.1 4.1 0 0 0 1.3 8.2Z"/><path d="M5.2 6.2V4.8M3.1 8.3H1.7M6.7 7.1l1-1"/></svg>
-        </button>
-        <button class="theme-btn" type="button" data-theme-choice="day" aria-label="Mode siang" title="Mode siang" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v2M12 19.5v2M4.1 4.1l1.4 1.4m13 13 1.4 1.4M2.5 12h2m15 0h2M4.1 19.9l1.4-1.4m13-13 1.4-1.4"/></svg>
-        </button>
-      </div>
       <div class="topbar-meta">
         <span class="pill">2024</span>
         <span class="pill">USD</span>
@@ -111,14 +97,13 @@
             <h2>Wawasan Sub-Kategori</h2>
             <button class="icon-btn" data-goto="kategori" title="Buka Kategori &amp; Retur" aria-label="Buka Kategori dan Retur">↗</button>
           </header>
-          <p class="card-sub">Klik judul kolom untuk mengurutkan, klik baris untuk melihat wawasan.</p>
+          <p class="card-sub">Klik judul kolom untuk mengurutkan.</p>
           <div class="table-wrap" id="tbl-sub"></div>
         </article>
 
         <article class="card">
           <header class="card-head">
             <h2>Pelacakan Target KPI</h2>
-            <button class="icon-btn" data-goto="target" title="Buka Target KPI" aria-label="Buka Target KPI">↗</button>
           </header>
           <p class="card-sub">Status 5 KPI × 12 bulan terhadap target</p>
           <div id="goal-folders" class="folders"></div>
@@ -126,10 +111,6 @@
         </article>
       </div>
 
-      <article class="card">
-        <header class="card-head"><h2>Jawaban Pertanyaan Bisnis</h2></header>
-        <div class="insight-grid" id="insight-list"></div>
-      </article>
     </section>
 
     <!-- =============================== TAB 2: TREN BULANAN =============================== -->
@@ -156,6 +137,26 @@
           <div class="table-wrap" id="tbl-bulan"></div>
         </article>
       </div>
+
+      <div class="grid grid-2-1">
+        <article class="card">
+          <header class="card-head"><h2>10 Kota Pelanggan Teratas</h2></header>
+          <p class="card-sub" id="sub-kota">Net Sales periode terpilih</p>
+          <div class="chart chart-tall" id="ch-kota-top"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Konsentrasi Penjualan</h2></header>
+          <div id="kota-ringkas"></div>
+        </article>
+      </div>
+      <article class="card">
+        <header class="card-head">
+          <h2>Semua Kota Pelanggan</h2>
+          <input type="search" class="search" id="cari-kota" placeholder="Cari kota…" aria-label="Cari kota">
+        </header>
+        <p class="card-sub">110 kota. Kategori tidak tersedia per kota, jadi filter kategori tidak berlaku di tab ini.</p>
+        <div class="table-wrap table-scroll" id="tbl-kota"></div>
+      </article>
     </section>
 
     <!-- =============================== TAB 3: KATEGORI & RETUR =============================== -->
@@ -182,75 +183,6 @@
       </article>
     </section>
 
-    <!-- =============================== TAB 4: KOTA PELANGGAN =============================== -->
-    <section class="tab-panel" id="tab-kota" role="tabpanel" hidden>
-      <div class="grid grid-2-1">
-        <article class="card">
-          <header class="card-head"><h2>10 Kota Pelanggan Teratas</h2></header>
-          <p class="card-sub" id="sub-kota">Net Sales periode terpilih</p>
-          <div class="chart chart-tall" id="ch-kota-top"></div>
-        </article>
-        <article class="card">
-          <header class="card-head"><h2>Konsentrasi Penjualan</h2></header>
-          <div id="kota-ringkas"></div>
-        </article>
-      </div>
-      <article class="card">
-        <header class="card-head">
-          <h2>Semua Kota Pelanggan</h2>
-          <input type="search" class="search" id="cari-kota" placeholder="Cari kota…" aria-label="Cari kota">
-        </header>
-        <p class="card-sub">110 kota. Kategori tidak tersedia per kota, jadi filter kategori tidak berlaku di tab ini.</p>
-        <div class="table-wrap table-scroll" id="tbl-kota"></div>
-      </article>
-    </section>
-
-    <!-- =============================== TAB 5: TARGET KPI =============================== -->
-    <section class="tab-panel" id="tab-target" role="tabpanel" hidden>
-      <div class="grid grid-5" id="target-cards"></div>
-      <article class="card">
-        <header class="card-head"><h2>Pencapaian Target per Bulan</h2></header>
-        <p class="card-sub">✓ tercapai · ≈ mendekati (selisih ≤ 10% dari target) · ✕ belum tercapai</p>
-        <div class="table-wrap" id="target-grid"></div>
-      </article>
-      <article class="card">
-        <header class="card-head"><h2>Cara Target Ditetapkan</h2></header>
-        <div class="prose" id="target-metode"></div>
-      </article>
-    </section>
-
-    <!-- =============================== TAB 6: TENTANG DATA =============================== -->
-    <section class="tab-panel" id="tab-tentang" role="tabpanel" hidden>
-      <div class="grid grid-2">
-        <article class="card prose">
-          <h2>Skenario dan Data</h2>
-          <p><b>AuraMode Global Retail</b> adalah organisasi ritel fesyen <b>fiktif</b>. Skenario ini asumsi yang disusun dari kolom data, bukan fakta tentang perusahaan nyata.</p>
-          <ul>
-            <li><b>Dataset:</b> Global Fashion Retail Sales, Kaggle (ricgomes), lisensi CC BY 4.0.</li>
-            <li><b>Periode analisis:</b> 1 Januari – 31 Desember 2024.</li>
-            <li><b>Filter:</b> transaksi bermata uang USD dan pelanggan di Amerika Serikat (110 kota), 767.923 baris item.</li>
-            <li><b>Tabel sumber:</b> transactions.csv, products.csv, customers.csv.</li>
-            <li><b>Privasi:</b> kolom Name, Email, Telephone, Date Of Birth, Job Title dibuang di tahap ETL.</li>
-            <li><b>Kota</b> berarti kota pelanggan (customers.City), bukan kota toko.</li>
-          </ul>
-          <h2>Pengguna Dashboard</h2>
-          <ul>
-            <li><b>Manajer Penjualan:</b> menentukan bulan, kategori, dan kota yang diprioritaskan (Net Sales, invoice, unit, AOV).</li>
-            <li><b>Manajer Produk:</b> meninjau kategori/sub-kategori dengan tingkat retur tinggi (Return Line Rate).</li>
-          </ul>
-          <h2>Batasan</h2>
-          <ul>
-            <li>Tidak ada data 2023 di dashboard, jadi perbandingan memakai bulan sebelumnya atau semester 1 vs semester 2.</li>
-            <li>Profitabilitas, efektivitas diskon, dan alasan retur di luar ruang lingkup.</li>
-            <li>Target adalah tolok ukur dari data 2024, bukan target resmi perusahaan.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <header class="card-head"><h2>Kamus KPI</h2></header>
-          <div class="table-wrap" id="tbl-kamus"></div>
-        </article>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
