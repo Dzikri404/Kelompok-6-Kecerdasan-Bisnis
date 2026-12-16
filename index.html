@@ -26,6 +26,17 @@
     </nav>
 
     <div class="topbar-actions">
+      <div class="theme-switch" role="group" aria-label="Pilih tema dashboard">
+        <button class="theme-btn" type="button" data-theme-choice="night" aria-label="Mode malam" title="Mode malam" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z"/><path d="M16.8 4.2v3.2M15.2 5.8h3.2"/></svg>
+        </button>
+        <button class="theme-btn" type="button" data-theme-choice="cloudy" aria-label="Mode berawan" title="Mode berawan" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 18.5h9.3a3.5 3.5 0 0 0 .3-7 5.7 5.7 0 0 0-10.9-1.2 4.1 4.1 0 0 0 1.3 8.2Z"/><path d="M5.2 6.2V4.8M3.1 8.3H1.7M6.7 7.1l1-1"/></svg>
+        </button>
+        <button class="theme-btn" type="button" data-theme-choice="day" aria-label="Mode siang" title="Mode siang" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v2M12 19.5v2M4.1 4.1l1.4 1.4m13 13 1.4 1.4M2.5 12h2m15 0h2M4.1 19.9l1.4-1.4m13-13 1.4-1.4"/></svg>
+        </button>
+      </div>
       <div class="topbar-meta">
         <span class="pill">2024</span>
         <span class="pill">USD</span>
@@ -67,7 +78,7 @@
             <h2>Net Sales per Bulan</h2>
             <button class="icon-btn" data-goto="tren" title="Buka Tren Bulanan" aria-label="Buka Tren Bulanan">↗</button>
           </header>
-          <p class="card-sub" id="sub-net">Garis putus-putus = target ≥ P75 bulanan</p>
+          <p class="card-sub" id="sub-net">Membandingkan Net Sales per bulan dan melihat pencapaian target.</p>
           <div class="chart" id="ch-net"></div>
         </article>
 
@@ -76,7 +87,7 @@
             <h2>Penggerak Penjualan</h2>
             <button class="icon-btn" data-goto="tren" title="Buka Tren Bulanan" aria-label="Buka Tren Bulanan">↗</button>
           </header>
-          <p class="card-sub">Indeks, rata-rata 2024 = 100</p>
+          <p class="card-sub">Membandingkan pergerakan Net Sales, invoice, dan AOV dengan indeks (rata-rata 2024 = 100).</p>
           <div class="legend" id="lg-driver"></div>
           <div class="chart" id="ch-driver"></div>
         </article>
@@ -86,7 +97,7 @@
             <h2>Net Sales per Kategori</h2>
             <button class="icon-btn" data-goto="kategori" title="Buka Kategori &amp; Retur" aria-label="Buka Kategori dan Retur">↗</button>
           </header>
-          <p class="card-sub" id="sub-kategori-periode">Periode terpilih</p>
+          <p class="card-sub" id="sub-kategori-periode">Membandingkan Net Sales antar kategori pada periode terpilih.</p>
           <div class="chart" id="ch-kategori"></div>
         </article>
       </div>
@@ -97,7 +108,7 @@
             <h2>Wawasan Sub-Kategori</h2>
             <button class="icon-btn" data-goto="kategori" title="Buka Kategori &amp; Retur" aria-label="Buka Kategori dan Retur">↗</button>
           </header>
-          <p class="card-sub">Klik judul kolom untuk mengurutkan.</p>
+          <p class="card-sub">Membandingkan Net Sales, unit terjual, dan tingkat retur per subkategori. Klik judul untuk mengurutkan atau klik baris untuk melihat wawasan.</p>
           <div class="table-wrap" id="tbl-sub"></div>
         </article>
 
@@ -105,7 +116,7 @@
           <header class="card-head">
             <h2>Pelacakan Target KPI</h2>
           </header>
-          <p class="card-sub">Status 5 KPI × 12 bulan terhadap target</p>
+          <p class="card-sub">Merangkum status target 5 KPI sepanjang 12 bulan dan progres pada periode terpilih.</p>
           <div id="goal-folders" class="folders"></div>
           <div id="goal-progress" class="progress-list"></div>
         </article>
@@ -117,7 +128,7 @@
     <section class="tab-panel" id="tab-tren" role="tabpanel" hidden>
       <article class="card">
         <header class="card-head"><h2>Net Sales, Invoice, Unit, dan AOV per Bulan</h2></header>
-        <p class="card-sub">Semua ukuran diindeks (rata-rata 2024 = 100) supaya bisa dibandingkan dalam satu sumbu. Arahkan kursor untuk nilai asli.</p>
+        <p class="card-sub">Membandingkan pergerakan 4 metrik dalam satu grafik. Rata-rata 2024 tiap metrik menjadi 100 agar skalanya sebanding; arahkan kursor untuk melihat nilai asli.</p>
         <div class="legend" id="lg-tren"></div>
         <div class="chart chart-tall" id="ch-tren-index"></div>
       </article>
@@ -127,13 +138,13 @@
       <div class="grid grid-2">
         <article class="card">
           <header class="card-head"><h2>Apa yang Menggerakkan Net Sales?</h2></header>
-          <p class="card-sub">Korelasi perubahan bulanan (Feb–Des) Net Sales dengan tiap pendorong</p>
+          <p class="card-sub">Mengukur seberapa searah perubahan bulanan Net Sales dengan invoice, unit terjual, dan AOV. Hubungan ini bukan bukti sebab-akibat.</p>
           <div class="table-wrap" id="tbl-korelasi"></div>
           <div class="note" id="note-korelasi"></div>
         </article>
         <article class="card">
           <header class="card-head"><h2>Tabel Bulanan</h2></header>
-          <p class="card-sub">Nilai asli tiap KPI; sel berwarna hijau berarti target tercapai.</p>
+          <p class="card-sub">Membandingkan nilai asli setiap KPI per bulan. Sel hijau berarti target tercapai.</p>
           <div class="table-wrap" id="tbl-bulan"></div>
         </article>
       </div>
@@ -141,7 +152,7 @@
       <div class="grid grid-2-1">
         <article class="card">
           <header class="card-head"><h2>10 Kota Pelanggan Teratas</h2></header>
-          <p class="card-sub" id="sub-kota">Net Sales periode terpilih</p>
+          <p class="card-sub" id="sub-kota">Membandingkan Net Sales 10 kota pelanggan teratas pada periode terpilih.</p>
           <div class="chart chart-tall" id="ch-kota-top"></div>
         </article>
         <article class="card">
@@ -154,7 +165,7 @@
           <h2>Semua Kota Pelanggan</h2>
           <input type="search" class="search" id="cari-kota" placeholder="Cari kota…" aria-label="Cari kota">
         </header>
-        <p class="card-sub">110 kota. Kategori tidak tersedia per kota, jadi filter kategori tidak berlaku di tab ini.</p>
+        <p class="card-sub">Mencari dan membandingkan Net Sales, invoice, unit, dan AOV dari 110 kota pelanggan. Filter kategori tidak berlaku di bagian ini.</p>
         <div class="table-wrap table-scroll" id="tbl-kota"></div>
       </article>
     </section>
@@ -164,12 +175,12 @@
       <div class="grid grid-2">
         <article class="card">
           <header class="card-head"><h2>Return Line Rate per Sub-Kategori</h2></header>
-          <p class="card-sub">Baris retur ÷ baris penjualan. Garis putus-putus = target ≤ 5,22%.</p>
+          <p class="card-sub">Membandingkan tingkat retur tiap kombinasi kategori–subkategori. RLR = baris Return ÷ baris Sale; garis putus-putus menunjukkan target ≤ 5,22%.</p>
           <div class="chart chart-xtall" id="ch-rlr-sub"></div>
         </article>
         <article class="card">
           <header class="card-head"><h2>Net Sales per Kategori per Bulan</h2></header>
-          <p class="card-sub">Batang bertumpuk tiga kategori produk</p>
+          <p class="card-sub">Membandingkan kontribusi Net Sales dari tiga kategori pada setiap bulan.</p>
           <div class="legend" id="lg-kat-bulan"></div>
           <div class="chart" id="ch-kat-bulan" style="height:440px"></div>
           <div class="kat-summary" id="kat-summary"></div>
@@ -177,7 +188,7 @@
       </div>
       <article class="card">
         <header class="card-head"><h2>Peta Panas Return Line Rate (Sub-Kategori × Bulan)</h2></header>
-        <p class="card-sub">Makin gelap makin tinggi tingkat retur. Arahkan kursor ke sel untuk detail.</p>
+        <p class="card-sub">Menemukan pola Return Line Rate tiap subkategori dari bulan ke bulan. Warna lebih gelap berarti tingkat retur relatif lebih tinggi; arahkan kursor untuk detail.</p>
         <div class="chart" id="ch-heatmap"></div>
         <div class="scale-legend" id="lg-heatmap"></div>
       </article>

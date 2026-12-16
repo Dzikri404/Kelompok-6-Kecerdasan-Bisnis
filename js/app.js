@@ -142,8 +142,8 @@
   function renderNetChart() {
     const vals = netBulanan(state.kategori);
     document.getElementById("sub-net").textContent = state.kategori === "all"
-      ? "Garis putus-putus = target ≥ P75 bulanan · klik batang untuk memfilter"
-      : `Kategori ${KATEGORI[state.kategori].short} (target hanya berlaku untuk total)`;
+      ? "Membandingkan Net Sales per bulan dan melihat pencapaian target. Klik batang untuk memilih bulan."
+      : "Membandingkan Net Sales per bulan untuk kategori terpilih. Klik batang untuk memilih bulan.";
     C.barTarget("#ch-net", {
       ariaLabel: "Net Sales per bulan 2024",
       data: vals.map((v, i) => ({ label: LABEL_BULAN[i], value: v, active: state.bulan === "all" || state.bulan === i })),
@@ -187,7 +187,7 @@
       color: KATEGORI[kat].hex, active: state.kategori === "all" || state.kategori === kat,
     }));
     const total = sum(rows.map((r) => r.value));
-    document.getElementById("sub-kategori-periode").textContent = `${namaPeriode()} · klik batang untuk memfilter`;
+    document.getElementById("sub-kategori-periode").textContent = `Membandingkan Net Sales antar kategori pada ${namaPeriode()}. Klik batang untuk memilih kategori.`;
     C.hbar("#ch-kategori", {
       ariaLabel: "Net Sales per kategori",
       data: rows, labelWidth: 56, valueFmt: F.usdShort,
@@ -334,7 +334,7 @@
     wrap.innerHTML = KPI.map((k) =>
       `<article class="card mini-card"><div class="kpi-label">${k.nama}</div>
         <div class="mini-value">${k.short(perBulan(k.key, now[k.key], idx.length))}</div>
-        <p class="card-sub">${state.bulan === "all" && ["net_sales", "invoice", "unit"].includes(k.key) ? "rata-rata per bulan" : namaPeriode()} · target ${k.arah === "naik" ? "≥" : "≤"} ${k.short(TARGET[k.key].target)}</p>
+        <p class="card-sub">Membandingkan ${k.nama} bulanan dengan target. ${state.bulan === "all" && ["net_sales", "invoice", "unit"].includes(k.key) ? "Nilai ditampilkan sebagai rata-rata per bulan" : namaPeriode()} · target ${k.arah === "naik" ? "≥" : "≤"} ${k.short(TARGET[k.key].target)}</p>
         <div class="chart" id="mini-${k.key}"></div></article>`).join("");
     KPI.forEach((k) => {
       const vals = nilaiBulanan(k.key);
@@ -439,7 +439,7 @@
       .sort((a, b) => b.net - a.net);
     const total = sum(rows.map((r) => r.net));
     document.getElementById("sub-kota").innerHTML =
-      `${namaPeriode()} · <span class="legend-item"><i class="legend-swatch" style="background:var(--s1)"></i>kota dengan toko AuraMode</span> &nbsp;<span class="legend-item"><i class="legend-swatch" style="background:#9dc8f7"></i>kota lain</span>`;
+      `Membandingkan Net Sales 10 kota pelanggan teratas pada ${namaPeriode()}. <span class="legend-item"><i class="legend-swatch" style="background:var(--s1)"></i>kota dengan toko AuraMode</span> &nbsp;<span class="legend-item"><i class="legend-swatch" style="background:#9dc8f7"></i>kota lainnya</span>`;
     const top = rows.slice(0, 10);
     C.hbar("#ch-kota-top", {
       ariaLabel: "10 kota pelanggan teratas",
@@ -452,7 +452,7 @@
     const s5 = sum(rows.slice(0, 5).map((r) => r.net)) / total * 100;
     const s10 = sum(top.map((r) => r.net)) / total * 100;
     document.getElementById("kota-ringkas").innerHTML = `
-      <p class="card-sub">${namaPeriode()} · total ${F.usdShort(total)} dari ${rows.length} kota</p>
+      <p class="card-sub">Melihat porsi Net Sales dari 5 kota pelanggan teratas, peringkat 6–10, dan kota lainnya. ${namaPeriode()} · total ${F.usdShort(total)} dari ${rows.length} kota.</p>
       <div class="stack-bar" aria-label="Pangsa Net Sales menurut kelompok kota">
         <span style="width:${s5}%;background:#257de0"></span>
         <span style="width:${s10 - s5}%;background:#9dc8f7"></span>
@@ -553,7 +553,12 @@
   }
 
   function initTheme() {
-    setTheme("day");
+    let saved = "day";
+    try { saved = localStorage.getItem(THEME_KEY) || saved; } catch (_) { /* Gunakan tema bawaan. */ }
+    setTheme(saved);
+    document.querySelectorAll(".theme-btn").forEach((button) => {
+      button.addEventListener("click", () => setTheme(button.dataset.themeChoice, true));
+    });
   }
 
   function render() {
