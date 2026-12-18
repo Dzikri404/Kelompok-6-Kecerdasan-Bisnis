@@ -348,20 +348,6 @@
       });
     });
 
-    const kor = korelasiPendorong();
-    const tingkat = (r) => (Math.abs(r) >= 0.7 ? "Kuat" : Math.abs(r) >= 0.4 ? "Sedang" : "Lemah");
-    T.sortable("#tbl-korelasi", {
-      rows: kor, sort: { key: "r", dir: "desc" },
-      columns: [
-        { key: "nama", label: "Pendorong", html: (r) => `<span class="chip"><i style="background:${KPI_BY[r.key].hex}"></i>${r.nama}</span>` },
-        { key: "r", label: "Korelasi (r)", num: true, html: (r) => F.dec(r.r) },
-        { key: "t", label: "Kekuatan", value: (r) => Math.abs(r.r), html: (r) => `${tingkat(r.r)}${r.r < 0 ? " (berlawanan)" : ""}` },
-        { key: "searah", label: "Bulan searah", num: true, html: (r) => `${r.searah} / ${r.n}` },
-      ],
-    });
-    document.getElementById("note-korelasi").innerHTML =
-      `<b>Kesimpulan P2:</b> Net Sales naik-turun hampir sepenuhnya mengikuti <b>${kor[0].nama}</b> dan <b>${kor[1].nama}</b>. AOV tidak ikut naik saat penjualan naik, jadi fokus utama adalah menambah jumlah transaksi (keputusan T1), sedangkan AOV (T2) perlu program tersendiri.`;
-
     T.sortable("#tbl-bulan", {
       rows: BULAN.map((b, i) => ({ ...b, i })), sort: { key: "i", dir: "asc" },
       columns: [{ key: "i", label: "Bulan", value: (r) => r.i, html: (r) => r.nama }].concat(KPI.map((k) => ({
